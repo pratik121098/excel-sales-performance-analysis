@@ -4,7 +4,7 @@ An Excel dashboard analysing 500 sales transactions from 2025.
 
 > The dataset is synthetic and was created for learning and portfolio use.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Business questions
 1. What are total revenue, profit, orders and units sold?
